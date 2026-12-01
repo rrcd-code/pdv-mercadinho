@@ -1,0 +1,13 @@
+# Binarios e objetos gerados na compilacao
+build/
+*.exe
+*.o
+
+# Saidas geradas pelos testes
+tests/saidas/
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
