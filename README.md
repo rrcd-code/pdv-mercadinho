@@ -358,6 +358,6 @@ pdv-mercadinho/
 
 | Nome | Papel |
 |------|-------|
-| _a preencher_ | _a preencher_ |
+| Rhaldney Robert Chaves Diniz | Desenvolvedor |
 
 <p align="center"><sub>Trabalho prático de <b>Programação Imperativa e Funcional</b> — CESAR School, 2026.2</sub></p>
