@@ -1,0 +1,4 @@
+[ERRO] Codigo 999 inexistente.
+[OK] Entrada registrada. Novo estoque de Arroz 5kg: 12
+[ERRO] Codigo 555 inexistente.
+  Quantidade .........: 12

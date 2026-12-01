@@ -1,0 +1,8 @@
+[ERRO] Digite um numero inteiro valido.
+[ERRO] O valor deve estar entre 1 e 7.
+[ERRO] Ja existe um produto com o codigo 101.
+[ERRO] O texto nao pode ficar vazio.
+[ERRO] Maximo de 30 caracteres.
+[ERRO] O valor deve estar entre 0.01 e 100000.00.
+[ERRO] O valor deve estar entre 0 e 100000.
+Produtos cadastrados: 2 de 50

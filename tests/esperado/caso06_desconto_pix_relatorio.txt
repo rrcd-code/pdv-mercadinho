@@ -1,0 +1,7 @@
+[ERRO] Codigo 888 inexistente.
+[OK] Biscoito removido do carrinho.
+Desconto de 10.00%: R$ 61.75 -> R$ 55.58
+[OK] Pagamento de R$ 55.58 aprovado (PIX).
+Vendas realizadas .......: 2
+Total arrecadado ........: R$ 69.95
+   - Acucar 1kg (cod. 302): 8 unidade(s)

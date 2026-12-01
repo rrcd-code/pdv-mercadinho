@@ -1,0 +1,21 @@
+abc
+9
+1
+101
+Arroz 5kg
+27.90
+10
+1
+101
+102
+
+Nome com bem mais de trinta caracteres
+Leite integral
+-5
+abc
+4.99
+-3
+2.5
+20
+3
+7

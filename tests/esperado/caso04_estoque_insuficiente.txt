@@ -1,0 +1,5 @@
+[ERRO] Estoque insuficiente! Solicitado: 5 | Disponivel: 3
+[ERRO] Estoque insuficiente! Nao ha unidades disponiveis deste produto.
+Troco ..............: R$      16.30
+[REPOSICAO] Arroz 5kg (cod. 101) esta com apenas 0 unidade(s).
+101      Arroz 5kg                           27.90      0  << BAIXO

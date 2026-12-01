@@ -1,0 +1,4 @@
+[AVISO] Nenhum produto cadastrado. Cadastre produtos antes de vender.
+[AVISO] Venda cancelada. Nenhum estoque foi alterado.
+Vendas realizadas .......: 0
+  Quantidade .........: 5

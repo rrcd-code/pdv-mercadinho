@@ -1,0 +1,4 @@
+[OK] Produto cadastrado com sucesso!
+102      Feijao carioca 1kg                   8.49      3  << BAIXO
+Produtos cadastrados: 3 de 50
+[AVISO] 1 produto(s) com estoque abaixo de 5 unidades

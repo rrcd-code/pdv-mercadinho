@@ -1,0 +1,15 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar (warnings tratados como erro)
+        run: make CFLAGS="-std=c99 -Wall -Wextra -pedantic -Werror -Iinclude"
+      - name: Executar testes
+        run: make test

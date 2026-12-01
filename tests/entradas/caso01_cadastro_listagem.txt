@@ -1,0 +1,17 @@
+1
+101
+Arroz 5kg
+27,90
+10
+1
+102
+Feijao carioca 1kg
+8.49
+3
+1
+103
+Oleo de soja 900ml
+7.99
+25
+3
+7
