@@ -51,6 +51,13 @@ void lerLinha(char *destino, int tamanho) {
         while ((c = getchar()) != '\n' && c != EOF) {
         }
     }
+
+    /* Remove o BOM UTF-8 (bytes EF BB BF) que o PowerShell envia no inicio
+       quando a entrada vem de um pipe (Get-Content arquivo | pdv.exe). */
+    if ((unsigned char) destino[0] == 0xEF && (unsigned char) destino[1] == 0xBB &&
+        (unsigned char) destino[2] == 0xBF) {
+        memmove(destino, destino + 3, strlen(destino + 3) + 1);
+    }
     removerEspacos(destino);
 }
 
