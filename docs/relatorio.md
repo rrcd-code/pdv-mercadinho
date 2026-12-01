@@ -10,7 +10,12 @@
 
 | Integrante | Papel |
 |------------|-------|
-| Rhaldney Robert Chaves Diniz | Desenvolvedor |
+| Rhaldney Robert Chaves Diniz | Desenvolvedor — módulo de estoque (cadastro, entrada, listagem, consulta) |
+| Rhaldney Robert Chaves Diniz | Desenvolvedor — módulo de venda (carrinho e baixa no estoque) |
+| Rhaldney Robert Chaves Diniz | Desenvolvedor — pagamento e relatório do dia |
+| Rhaldney Robert Chaves Diniz | Desenvolvedor — validação de entradas e interface |
+| Rhaldney Robert Chaves Diniz | Testes e roteiro de demonstração |
+| Rhaldney Robert Chaves Diniz | Integração, documentação e relatório |
 
 ## 2. Como compilar e usar
 
