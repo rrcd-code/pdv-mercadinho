@@ -10,7 +10,7 @@
 
 | Integrante | Papel |
 |------------|-------|
-| _Nome 1_ | Módulo de estoque (cadastro, entrada, listagem, consulta) |
+| Rhaldney Robert Chaves Diniz | Módulo de estoque (cadastro, entrada, listagem, consulta) |
 | _Nome 2_ | Módulo de venda (carrinho e baixa no estoque) |
 | _Nome 3_ | Pagamento e relatório do dia |
 | _Nome 4_ | Validação de entradas (utils) e interface |
