@@ -315,7 +315,8 @@ pdv-mercadinho/
 │   └── executar_testes.sh
 ├── docs/
 │   ├── roteiro-testes.md # Roteiro de demonstração (7 casos)
-│   └── relatorio.md      # Modelo do relatório (exportar para PDF)
+│   ├── relatorio.pdf     # Relatório entregável (2 páginas)
+│   └── relatorio.md      # Mesmo conteúdo em Markdown
 ├── .github/workflows/ci.yml
 ├── Makefile
 └── build.bat
@@ -351,6 +352,16 @@ pdv-mercadinho/
 | `TAM_NOME` | 30 caracteres |
 | `ESTOQUE_MINIMO` | 5 unidades |
 | `DESCONTO_MAXIMO` | 50% |
+
+---
+
+## 📄 Entregáveis
+
+| Entregável | Onde está |
+|------------|-----------|
+| Código-fonte em C | [src/](src/) e [include/](include/) |
+| Relatório em PDF (2 páginas) | [docs/relatorio.pdf](docs/relatorio.pdf) |
+| Roteiro de testes (7 casos) | [docs/roteiro-testes.md](docs/roteiro-testes.md) + [tests/](tests/) |
 
 ---
 
